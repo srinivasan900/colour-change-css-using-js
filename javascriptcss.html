@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            background-color: rgb(0, 0, 8);
+            width: 1500px;
+            height: 400px;
+            padding-left: 500px;
+            padding-top: 100px;
+            color: antiquewhite;
+            font-weight: bold;
+            font-family: 'Times New Roman', Times, serif;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">I can change this box color</div>
+    <button onclick="change()">change color</button>
+<script>
+    var box = document.getElementById("box")
+    function change()
+    {
+        box.style.backgroundColor = "blue";
+    }
+</script>
+</body>
+</html>
